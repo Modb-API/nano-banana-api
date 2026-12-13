@@ -4,7 +4,7 @@
 
 为三种 Nano Banana 路由生成商品图提示词、单图请求和对照实验，导出可在本地执行的 cURL。
 
-[打开工具](https://modb-api.github.io/nano-banana-api/) · [模型选型手册](https://github.com/Modb-API/ai-model-guide) · [ModbAPI 模型与价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=nano-banana-api&utm_content=readme)
+[打开工具](https://kit.modbapi.com/nano-banana-api/) · [模型选型手册](https://github.com/Modb-API/ai-model-guide) · [ModbAPI 模型与价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=nano-banana-api&utm_content=readme)
 
 下载仓库后直接打开 `index.html` 即可离线使用。全部计算在浏览器本地完成，支持复制或下载结果。无需安装依赖，页面不收集密钥。
 
@@ -32,4 +32,4 @@
 
 固定商品、视角和背景，只改光线。逐张检查商标、阴影和瓶身轮廓。
 
-[Nano Banana 2 和 Pro：商品图怎样比光线？](https://modb-api.github.io/ai-model-guide/guide-banana-light.html) · [nano-banana-2](https://modb-api.github.io/ai-model-guide/nano-banana-2.html) · [nano-banana-pro](https://modb-api.github.io/ai-model-guide/nano-banana-pro.html) · [Grok Imagine · 图片与视频 API](https://modb-api.github.io/grok-imagine-api/) · [提示词批量生成器 · Prompt Matrix](https://modb-api.github.io/prompt-matrix/)
+[Nano Banana 2 和 Pro：商品图怎样比光线？](https://guide.modbapi.com/guide-banana-light.html) · [nano-banana-2](https://guide.modbapi.com/nano-banana-2.html) · [nano-banana-pro](https://guide.modbapi.com/nano-banana-pro.html) · [Grok Imagine · 图片与视频 API](https://kit.modbapi.com/grok-imagine-api/) · [提示词批量生成器 · Prompt Matrix](https://kit.modbapi.com/prompt-matrix/)
