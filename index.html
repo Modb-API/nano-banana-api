@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Nano Banana API · 构图实验室 | ModbAPI</title>
+    <meta
+      name="description"
+      content="为三种 Nano Banana 路由生成商品图提示词、单图请求和对照实验，导出可在本地执行的 cURL。"
+    />
+    <link rel="canonical" href="https://modb-api.github.io/nano-banana-api/" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <a href="https://modb-api.github.io/ai-model-guide/">M　模型指南</a
+        ><a href="https://github.com/Modb-API/nano-banana-api">GitHub 源码 ↗</a>
+      </nav>
+      <header>
+        <small>MODBAPI　/　TOOL 01</small>
+        <h1>Nano Banana API · 构图实验室</h1>
+        <p>
+          为三种 Nano Banana 路由生成商品图提示词、单图请求和对照实验，导出可在本地执行的 cURL。
+        </p>
+      </header>
+      <section>
+        <form id="settings">
+          <h2>画面设置</h2>
+          <label
+            >模型 ID<select id="model">
+              <option>nano-banana-2</option>
+              <option>nano-banana-2.1</option>
+              <option>nano-banana-pro</option>
+            </select></label
+          ><label
+            >商品与材质<input
+              id="subject"
+              type="text"
+              value="磨砂玻璃香水瓶，浅金色瓶盖"
+              step="any" /></label
+          ><label
+            >光线<select id="light">
+              <option>窗边柔光</option>
+              <option>棚拍硬光</option>
+              <option>日落逆光</option>
+            </select></label
+          ><label
+            >构图<select id="layout">
+              <option>右侧留白</option>
+              <option>中心构图</option>
+              <option>俯视平铺</option>
+            </select></label
+          ><label
+            >额外要求<textarea id="extra">
+青绿色背景，保留瓶身标签，画面中只出现一件商品。</textarea
+            ></label
+          ><label
+            >对照实验<select id="exp">
+              <option>只生成当前方案</option>
+              <option>改变光线，其他条件不变</option>
+            </select></label
+          >
+        </form>
+        <aside>
+          <div class="bar">
+            <h2>请求预览</h2>
+            <div><button id="copy">复制结果</button> <button id="save">下载</button></div>
+          </div>
+          <pre id="result" aria-live="polite"></pre>
+          <p>
+            本页仅生成示例。执行前在自己的终端设置 MODB_API_KEY。每次执行生成命令都可能产生费用。
+          </p>
+        </aside>
+      </section>
+      <article>
+        <h2>使用方法</h2>
+        <p>
+          <strong>1. 先确认模型名</strong>　用 GET /v1/models 核对 nano-banana-2、nano-banana-2.1 或
+          nano-banana-pro。这里使用兼容接口 POST /v1/images/generations。
+        </p>
+        <p>
+          <strong>2. 固定商品，改变光线</strong
+          >　先用单个方案检查标签和瓶口。打开对照模式会输出三条独立命令，依次比较高光、阴影和主体边缘。随机生成也会造成差异，不能把单次结果视作性能排名。
+        </p>
+        <p>
+          <strong>3. 保存结果</strong>　响应中查看 data[0].url 或
+          data[0].b64_json。需要更换已有图片的局部时请核对编辑接口，不要把图片网址拼进文生图提示词。
+        </p>
+        <p><a href="https://help.modbapi.com/image/banana/">Banana 接入文档</a></p>
+      </article>
+      <footer>
+        本地处理 · 无需填写密钥<a
+          href="https://modbapi.com/zh/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=nano-banana-api&amp;utm_content=tool"
+          >在 ModbAPI 核对模型与定价 ↗</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>
