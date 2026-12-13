@@ -1,5 +1,7 @@
 # Nano Banana API · 构图实验室
 
+[English](README.en.md)
+
 为三种 Nano Banana 路由生成商品图提示词、单图请求和对照实验，导出可在本地执行的 cURL。
 
 [打开工具](https://modb-api.github.io/nano-banana-api/) · [模型选型手册](https://github.com/Modb-API/ai-model-guide) · [ModbAPI 模型与价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=nano-banana-api&utm_content=readme)
@@ -25,3 +27,9 @@
 [Banana 接入文档](https://help.modbapi.com/image/banana/)
 
 模型与协议按 2026-12-13 的公开目录整理，实际权限以当前分组为准。反馈问题时请附上输入条件和预期结果，移除个人数据与密钥。
+
+## 商品图对照时先固定什么？
+
+固定商品、视角和背景，只改光线。逐张检查商标、阴影和瓶身轮廓。
+
+[Nano Banana 2 和 Pro：商品图怎样比光线？](https://modb-api.github.io/ai-model-guide/guide-banana-light.html) · [nano-banana-2](https://modb-api.github.io/ai-model-guide/nano-banana-2.html) · [nano-banana-pro](https://modb-api.github.io/ai-model-guide/nano-banana-pro.html) · [Grok Imagine · 图片与视频 API](https://modb-api.github.io/grok-imagine-api/) · [提示词批量生成器 · Prompt Matrix](https://modb-api.github.io/prompt-matrix/)

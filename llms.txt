@@ -1,0 +1,16 @@
+# Nano Banana API · 构图实验室 / Product photo prompt builder
+
+> 为三种 Nano Banana 路由生成商品图提示词、单图请求和对照实验，导出可在本地执行的 cURL。
+
+Compare three lighting setups with the same product. Keep the label and framing fixed, export the cURL commands and check highlights and edges separately.
+
+## Links
+
+- [Tool](https://modb-api.github.io/nano-banana-api/)
+- [README](https://github.com/Modb-API/nano-banana-api/blob/main/README.en.md)
+- [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=nano-banana-api&utm_content=llms)
+- [Nano Banana 2 和 Pro：商品图怎样比光线？](https://modb-api.github.io/ai-model-guide/guide-banana-light.html)
+- [nano-banana-2](https://modb-api.github.io/ai-model-guide/nano-banana-2.html)
+- [nano-banana-pro](https://modb-api.github.io/ai-model-guide/nano-banana-pro.html)
+- [Grok Imagine · 图片与视频 API](https://modb-api.github.io/grok-imagine-api/)
+- [提示词批量生成器 · Prompt Matrix](https://modb-api.github.io/prompt-matrix/)
